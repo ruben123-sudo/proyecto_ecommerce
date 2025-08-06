@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce - Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+    <header class="py-5">
+        <h1 class="text-center">Tienda 
+            <span class="text-primary">Muebles</span></h1>
+    </header>
+<body data-aos="flip-left">
+    <div class="border-top py-4">
+        <div class="navbar navbar-expand-lg container navbar-light">
+            <a class="navbar-brand nombre-sitio d-lg-none fs-2 fw-bold text-uppercase" href="index.html">
+                Tienda Muebles
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navegacion" class="collapse navbar-collapse"> 
+                <nav class="navbar-nav container text-center d-flex flex-md-row justify-content-md-between">
+                    <a class="text-dark subrayado  text-decoration-none" href="index.html">Inicio</a>
+                    <a class="text-dark subrayado text-decoration-none" href="nosotros.html">Nosotros</a>
+                    <a class="text-dark subrayado text-decoration-none" href="tienda.html">Tienda</a>
+                    <a class="text-dark subrayado text-decoration-none" href="blog.html">Blog</a>
+                    <a class="text-dark subrayado text-decoration-none" href="galeria.html">Galeria</a>
+                    <a class="text-dark subrayado text-decoration-none" href="contacto.html">Contacto</a>
+                </nav>
+</div>
+</div>
+</div>
+
+    <main class="container-xl py-5">
+        <h2 class="text-center my-5 ">Contacto</h2>
+
+        <div class="row justify-content-center">
+            <form class="col-md-8 needs-validation" novalidate>
+                <fieldset>
+                    <legend class="bg-primary text-center text-white fs-2 fw-bold">Tus datos</legend>
+                    <div class="mb-3">
+                        <label class="form-label" for="Nombre:">Nombre</label>
+                        <input type="text" class="form-control bg-dark rounded" id="nombre" placeholder="Tu nombre" required>
+                        <span class="invalid-feedback">Hubo un error...</span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="Asunto:">Asunto</label>
+                        <input type="text" class="form-control bg-dark rounded"" id="asunto" placeholder="Tu Asunto">
+                        <span class="valid-feedback">Bien</span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="email:">Email</label>
+                        <input type="email" class="form-control bg-dark rounded"" id="email" placeholder="Tu email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="tel:">Telefono</label>
+                        <input type="tel" class="form-control bg-dark rounded"" id="tel" placeholder="Tu telefono">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" for="mensaje:">Mensaje:</label>
+                        <textarea class="form-control bg-dark rounded" placeholder="Escribe aqui el mensaje" rows="10"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend class="bg-primary text-center text-white fs-2 fw-bold">Pais</legend>
+                    <div class="mb-3">
+                        <label class="form-label" for="pais:">Pais:</label>
+                        <select class="form-control bg-dark rounded text-white" id="pais">
+                            <option value="">--Seleccione--</option>
+                            <option value="MX">Mexico</option>
+                            <option value="PR">Peru</option>
+                            <option value="CO">Colombia</option>
+                            <option value="AR">Argentina</option>
+                            <option value="ES">España</option>
+                            <option value="CL">Chile</option>
+
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend class="bg-primary text-center text-white fs-2 fw-bold">Informacion extra</legend>
+
+                    <div class="mb-3 form-check">
+                        <label class="form-label" for="cliente">Cliente</label>
+                        <input name="tipo" type="radio" class="form-check-input" id="cliente">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <label class="form-label" for="proveedor">Proveedor</label>
+                        <input name="tipo" type="radio" class="form-check-input" id="proveedor">
+                    </div>
+                </fieldset>
+
+                <div class="d-grid d-md-flex">
+                    <input class="btn btn-secondary fs-2 px-5 mt-5 boton_formulario" type="submit" value="Enviar Formulario">
+                </div>
+            </form>
+        </div>
+
+    </main>
+    
+
+    <footer class="mt-5 py-5 border-top">
+        <div class="container-xl mt-5">
+            <div class="row">
+                <div class="col-md-4 mb-4 text-center">
+                    <h3 class="mb-4">Categorias</h3>
+                    <nav class="d-flex flex-column">
+                        <a class="text-dark text-decoration-none" href="#">Cocina</a>
+                        <a class="text-dark text-decoration-none" href="#">Oficina</a>
+                        <a class="text-dark text-decoration-none" href="#">Jardineria</a>
+                        <a class="text-dark text-decoration-none" href="#">Cochera</a>
+                        <a class="text-dark text-decoration-none" href="#">Dormitorios</a>
+                    </nav>
+                </div>
+
+                <div class="col-md-4 mb-4 text-center">
+                    <h3 class="mb-4">Sobre Nosotros</h3>
+                    <nav class="d-flex flex-column">
+                        <a class="text-dark text-decoration-none" href="#">Nuestra historia</a>
+                        <a class="text-dark text-decoration-none" href="#">Mision, Vision y valores</a>
+                        <a class="text-dark text-decoration-none" href="#">Carreras</a>
+                        <a class="text-dark text-decoration-none" href="#">Politica de privacidad</a>
+                        <a class="text-dark text-decoration-none" href="#">Terminos del servicio</a>
+                    </nav>
+                </div>
+
+                <div class="col-md-4 mb-4 text-center">
+                    <h3 class="mb-4">Soporte</h3>
+                    <nav class="d-flex flex-column">
+                        <a class="text-dark text-decoration-none" href="#">Preguntas frecuentes</a>
+                        <a class="text-dark text-decoration-none" href="#">Ayuda en linea</a>
+                        <a class="text-dark text-decoration-none" href="#">Confianza y seguridad</a>
+                    </nav>
+                </div>
+            </div>
+
+            <p class="mt-5 text-center fs-2">Todos los derechos Reservados. <span class="text-primary">TiendaMuebles</span></p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+</body>
+</html>
